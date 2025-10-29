@@ -1,0 +1,3 @@
+python /share/home/HeMinjun/scripts/metaphlan_level_extractor.py \
+  /share/home/metagenome/BRJ_RCT/analysis_fecal/04.metaphlan4+humann3/result/metaphlan4/taxonomy.tsv \
+  /share/home/metagenome/BRJ_RCT/analysis_fecal/04.metaphlan4+humann3/result/metaphlan4/level
